@@ -1,2 +1,2 @@
 # adolescencia
-nose
+no se
